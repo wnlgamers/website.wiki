@@ -1,5 +1,3 @@
-# Advanced Workflow for Contributing
-
 This guide is for contributors working locally with Git to make larger changes to the WNL Gamers site.
 
 ---
