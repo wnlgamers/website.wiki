@@ -9,6 +9,7 @@ This wiki contains key information about how the website is structured and confi
 - [Navigation Management](#navigation-management)
 - [Host Profile Configuration](#host-profile-configuration)
 - [Styling and Custom CSS](#styling-and-custom-css)
+- [Future considerations](#future-considerations)
 - [Preview and Deployment](#preview-and-deployment)
 
 ---
@@ -86,6 +87,21 @@ This file starts with:
 ```
 
 Additional CSS is written below the import to override theme defaults. Responsive tweaks, layout changes, and host styling are all handled here.
+
+---
+
+## Future Considerations
+
+### Cookie Consent and Google Analytics
+
+Currently, the site does **not** use any cookies or tracking scripts, so a cookie banner is **not required** under UK and EU regulations (GDPR, PECR).
+
+If we ever add Google Analytics or other third-party tools that set cookies:
+- We **must** introduce a cookie consent mechanism that prevents those scripts from loading until the user agrees.
+- A simple tool like [Osano CookieConsent](https://www.osano.com/cookieconsent) can be used to block scripts conditionally.
+- Implementation is lightweight and can be done via JavaScript.
+
+We’ve parked an [open GitHub issue](https://github.com/wnlgamers/website/issues) to track this idea.
 
 ---
 
