@@ -1,0 +1,110 @@
+# WNL Gamers Website - Configuration Notes
+
+This wiki contains key information about how the website is structured and configured. It's intended for contributors or maintainers who want to understand how the site works under the hood.
+
+---
+
+## Contents
+- [Overview](#overview)
+- [Navigation Management](#navigation-management)
+- [Host Profile Configuration](#host-profile-configuration)
+- [Styling and Custom CSS](#styling-and-custom-css)
+- [Preview and Deployment](#preview-and-deployment)
+
+---
+
+## Overview
+The WNL Gamers website is built using **Jekyll** and hosted on **Cloudflare Pages**. Content is written in Markdown, with layouts and includes rendered via Liquid templating.
+
+Key features:
+- Custom navigation powered by a YAML data file.
+- Host profiles dynamically generated from a central data file.
+- Game lists loaded from BoardGameGeek via client-side JavaScript.
+- Responsive CSS and custom theme tweaks.
+
+---
+
+## Navigation Management
+The navigation bar at the top of the site is controlled via a YAML file at:
+
+```
+_data/navigation.yml
+```
+
+Each entry in the file represents a page tab:
+```yaml
+- name: Home
+  url: /
+- name: Games
+  url: /games
+- name: Hosts
+  url: /hosts
+- name: About
+  url: /about
+```
+
+To change the order or add a new page to the navigation:
+1. Update the `navigation.yml` file.
+2. Ensure the corresponding `.md` page exists in the root or appropriate folder.
+
+---
+
+## Host Profile Configuration
+Host information and geeklist IDs are stored in the data file:
+
+```
+_data/hosts.yml
+```
+
+Example structure:
+```yaml
+- name: Phil
+  geeklist_id: 355850
+  bio: "I love quirky, clever games and sharing them with new people."
+  image: phil.jpg
+```
+
+This is dynamically rendered in the `/hosts` page, using JavaScript to load geeklists and bio content based on the data file. If you want to:
+- Add a new host: create a new entry in the YAML file and add a matching image in `assets/images/hosts/`
+- Change a geeklist: update the `geeklist_id` in the file
+- Update bio: edit the `bio` field
+
+---
+
+## Styling and Custom CSS
+The theme uses the [Midnight GitHub Pages theme](https://github.com/pages-themes/midnight), with custom styles added via:
+
+```
+assets/css/style.scss
+```
+
+This file starts with:
+```scss
+---
+---
+@import "{{ site.theme }}";
+```
+
+Additional CSS is written below the import to override theme defaults. Responsive tweaks, layout changes, and host styling are all handled here.
+
+---
+
+## Preview and Deployment
+Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed to the production site.
+
+### Development Flow:
+- Use feature branches (e.g. `feature/content-update`) for changes
+- Merge into the `staging` branch to preview live
+- Once approved, submit a PR from `staging` into `main`
+
+### Preview Site:
+- Cloudflare deploys the `staging` branch to a preview subdomain
+- This is useful to test layout changes before going live
+
+---
+
+For more on contributing, check the [CONTRIBUTING.md](https://github.com/wnlgamers/website/blob/main/CONTRIBUTING.md) file in the repo.
+
+---
+
+Let us know if you'd like anything added to this page!
