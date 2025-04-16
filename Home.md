@@ -90,7 +90,7 @@ Additional CSS is written below the import to override theme defaults. Responsiv
 ---
 
 ## Preview and Deployment
-Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed to the production site.
+Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed to the production site - [wnlgamers.uk](https://wnlgamers.uk)
 
 ### Development Flow:
 - Use feature branches (e.g. `feature/content-update`) for changes
@@ -98,7 +98,7 @@ Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed 
 - Once approved, submit a PR from `staging` into `main`
 
 ### Preview Site:
-- Cloudflare deploys the `staging` branch to a preview subdomain
+- Cloudflare deploys the `staging` branch to a preview subdomain - [staging.wnlgamers.uk](https://staging.wnlgamers.uk)
 - This is useful to test layout changes before going live
 
 ---
