@@ -119,7 +119,7 @@ Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed 
 
 ---
 
-For more on contributing, check the [CONTRIBUTING.md](https://github.com/wnlgamers/website/blob/main/CONTRIBUTING.md) file in the repo.
+For more on contributing, check the [CONTRIBUTING.md](https://github.com/wnlgamers/website/blob/main/.github/CONTRIBUTING.md) file in the repo.
 
 ---
 
