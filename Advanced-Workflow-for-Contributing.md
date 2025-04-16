@@ -70,7 +70,7 @@ Production lives at [https://wnlgamers.uk](https://wnlgamers.uk)
 ## 🔐 Notes
 
 - Never commit the `_site/` folder.
-- Avoid accidental changes to `.gitignore`, GitHub workflows, or domain files like `CNAME`.
+- Avoid accidental changes to `.gitignore`, GitHub workflows, or key files like _config.yml
 
 ---
 
