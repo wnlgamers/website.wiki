@@ -1,89 +1,77 @@
-This guide is for contributors working locally with Git to make larger changes to the WNL Gamers site.
+# Advanced Contributor Setup
+
+This page provides details for contributors who want to run the WNL Gamers website locally or customise its layout and structure.
 
 ---
 
-## 1. Set Up Your Local Environment
+## 🧰 Tools You’ll Need
 
-- Clone the repository from GitHub.
-- Install Ruby, Bundler, and Jekyll (see the Wiki for full setup instructions).
-- From the root of the project, run:
-  ```bash
-  bundle install
-  bundle exec jekyll serve
-  ```
-- Visit `http://localhost:4000` in your browser to preview the site.
+- **Git** – [Download](https://git-scm.com/)
+- **Ruby** – Used by Jekyll
+  - [Windows](https://rubyinstaller.org/)
+  - macOS: `brew install ruby`
+  - Linux: `sudo apt install ruby-full`
+- **Bundler** – Dependency manager: `gem install bundler`
+- **Jekyll** – Static site generator: `gem install jekyll`
 
 ---
 
-## 2. Create a Feature Branch
+## 🖥️ Running the Site Locally
 
-Start by making sure your `main` branch is up to date:
+### Option 1 – Terminal Setup
 
 ```bash
-git checkout main
-git pull origin main
+git clone https://github.com/wnlgamers/website.git
+cd website
+bundle install
+bundle exec jekyll serve
 ```
 
-Then create a new branch for your work:
+Visit [http://localhost:4000](http://localhost:4000) to preview.
 
+### Option 2 – Using Visual Studio Code
+
+1. Clone the repo inside VS Code
+2. Install extensions:
+   - Ruby
+   - Markdown All in One
+3. Open Terminal in VS Code and run:
 ```bash
-git checkout -b feature/your-branch-name
-```
-
----
-
-## 3. Make and Commit Your Changes
-
-After editing or adding files:
-
-```bash
-git add .
-git commit -m "Descriptive commit message"
-```
-
----
-
-## 4. Keep Your Branch in Sync
-
-Before submitting a pull request, rebase your branch to make sure it's up to date with `main`:
-
-```bash
-git fetch origin
-git rebase origin/main
-```
-
-If there are merge conflicts, Git will prompt you to resolve them.
-
----
-
-## 5. Push Your Branch
-
-```bash
-git push -u origin feature/your-branch-name
+bundle exec jekyll serve
 ```
 
 ---
 
-## 6. Open a Pull Request
+## 🧪 Configuration Tips
 
-Go to the GitHub repository and click "Compare & Pull Request" for your branch.
+- You can use multiple config files:
+```bash
+bundle exec jekyll serve --config _config.yml,_config_dev.yml
+```
 
-- Add a clear title and description.
-- Link to any relevant issues (e.g., `Closes #12`).
-- Wait for review and approval before merging.
-
----
-
-## 7. Preview Deployment
-
-Once your PR is open, Cloudflare Pages will automatically create a preview site for the branch.
-
-You can view the link in the PR comments section from the Cloudflare bot.
+- Styles and layouts are controlled in:
+  - `_layouts`, `_includes`, and `_sass`
+  - Custom styles in `assets/css/style.scss`
 
 ---
 
-## Notes
+## 📤 Deployment & Preview
 
-- Avoid committing `_site/` or any build artifacts.
-- Avoid changing configuration or workflow files unless required.
-- Keep PRs focused and scoped to a single change or feature.
+- The site is deployed via **Cloudflare Pages**.
+- Every branch automatically generates a **preview** site at:
+```
+https://[branch-name].website-a8e.pages.dev/
+```
+
+Production lives at [https://wnlgamers.uk](https://wnlgamers.uk)
+
+---
+
+## 🔐 Notes
+
+- Never commit the `_site/` folder.
+- Avoid accidental changes to `.gitignore`, GitHub workflows, or domain files like `CNAME`.
+
+---
+
+Thanks for helping keep things tidy!
