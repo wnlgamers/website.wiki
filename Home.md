@@ -109,7 +109,7 @@ We’ve parked an [open GitHub issue](https://github.com/wnlgamers/website/issue
 Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed to the production site - [wnlgamers.uk](https://wnlgamers.uk)
 
 ### Development Flow:
-- Use feature branches (e.g. `feature/content-update`) for changes
+- Use feature branches (e.g. `feature/content-update`) for changes - [See branch naming conventions](https://github.com/wnlgamers/website/wiki/Git-Cheat-Sheet#-branch-naming-conventions)
 - Merge into the `staging` branch to preview live
 - Once approved, submit a PR from the feature branch into `main`
 
