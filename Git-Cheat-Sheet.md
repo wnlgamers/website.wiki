@@ -12,6 +12,24 @@ git checkout main
 git pull origin main
 git checkout -b feature/your-branch-name
 ```
+## 🍃 Branch Naming Conventions
+
+To keep our repository organised and easy to navigate, we follow a standard naming convention for all branches. Please use the prefixes below when creating a new branch.
+
+| Prefix       | Purpose                                                              | Example                        |
+|--------------|----------------------------------------------------------------------|--------------------------------|
+| `feature/`   | New features, content additions, or layout changes                   | `feature/host-bios`            |
+| `bugfix/`    | Fixing bugs, layout issues, or broken behaviour                      | `bugfix/footer-wrap`           |
+| `hotfix/`    | Urgent fix to production (usually merged directly to `main`)        | `hotfix/email-link`            |
+| `chore/`     | Routine maintenance like dependency upgrades or config changes      | `chore/dependency-updates`     |
+| `docs/`      | Documentation updates (README, wiki, contributing guides)           | `docs/contributing-update`     |
+| `test/`      | Experimental or spike work not yet approved for release             | `test/calendar-feed`           |
+
+### Notes
+- Branch names should be lowercase and use hyphens (`-`) to separate words.
+- Keep names short but descriptive.
+- You can always refer to this file when naming your branches.
+
 
 ## 💾 Saving your work
 ```bash
