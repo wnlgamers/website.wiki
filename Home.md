@@ -111,7 +111,7 @@ Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed 
 ### Development Flow:
 - Use feature branches (e.g. `feature/content-update`) for changes
 - Merge into the `staging` branch to preview live
-- Once approved, submit a PR from `staging` into `main`
+- Once approved, submit a PR from the feature branch into `main`
 
 ### Preview Site:
 - Cloudflare deploys the `staging` branch to a preview subdomain - [staging.wnlgamers.uk](https://staging.wnlgamers.uk)
