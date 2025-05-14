@@ -110,12 +110,12 @@ Live hosting is managed via **Cloudflare Pages**. The `main` branch is deployed 
 
 ### Development Flow:
 - Use feature branches (e.g. `feature/content-update`) for changes - [See branch naming conventions](https://github.com/wnlgamers/website/wiki/Git-Cheat-Sheet#-branch-naming-conventions)
-- Merge into the `staging` branch to preview live
-- Once approved, submit a PR from the feature branch into `main`
+- Test the branch locally or through the relevant Cloudflare site e.g. bugfix-removespaceinfooter.website-a8e.pages.dev
+- Once ready, submit a PR from the feature branch into `main`
+- A link to the Cloudflare test site will be included in the PR under Checks > Cloudflare workers and pages
 
 ### Preview Site:
-- Cloudflare deploys the `staging` branch to a preview subdomain - [staging.wnlgamers.uk](https://staging.wnlgamers.uk)
-- This is useful to test layout changes before going live
+![image](https://github.com/user-attachments/assets/b0609bfd-4b5d-45a1-9b86-6ec149cdb46d)
 
 ---
 
