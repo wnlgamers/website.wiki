@@ -56,8 +56,8 @@ git add .
 git rebase --continue
 ```
 
-## 🧼 Deleting finished branches
+## 🧼 View and delete finished local branches
 ```bash
+git branch
 git branch -d feature/your-branch-name
-git push origin --delete feature/your-branch-name
 ```
